@@ -104,3 +104,7 @@ node test/engine.test.mjs
 - PDFs and other non-HTML resources are not extracted.
 - Reports are plain Markdown in the session workspace; nothing is uploaded or synced.
 - Tested against DSH `0.2.2-rc.5`. Slot IDs, tool contracts, and Remote shapes may change in later releases.
+
+## License
+
+MIT © 2026 leonardrua. See [LICENSE](LICENSE).
