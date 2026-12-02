@@ -1,0 +1,5 @@
+- insert:
+    - id: deep-research
+      name: '@local/dsh-deep-research'
+      config:
+        reportDir: research

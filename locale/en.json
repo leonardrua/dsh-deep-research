@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Deep research",
+    "description": "Runs multi-round web investigation and writes a long-form report with linked citations, saved to the workspace.",
+    "detail": "docs/DETAIL.md"
+  }
+}
