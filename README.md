@@ -36,10 +36,10 @@ Uninstall from **Plugins → Deep research → Remove**.
 
 ### From the sidebar
 
-1. Open **Deep research** in the sidebar.
-2. Enter a topic. Optionally add focus questions/constraints.
+1. Open **Deep research** in the sidebar. The page is a conversation-style launcher: a greeting, one composer card, prompt suggestions, and a history of earlier threads.
+2. Type a research question in the composer. Press **Enter** to start (Shift+Enter adds a line). Optionally open **Focus** for constraints.
 3. Pick a depth: **Quick** (3–5 min, 8-source target), **Standard** (8–12 min, 15-source target), or **Deep** (15–25 min, 25-source target).
-4. Select a workspace and press **Start research**.
+4. Select a workspace and press the send arrow.
 
 The page opens the new session; the agent runs the protocol and saves the report. Reports are plain Markdown under `research/` in the workspace.
 
